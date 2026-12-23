@@ -54,5 +54,14 @@ while True:
 
 # TODO 7. cart가 비어 있으면 "주문 내역이 없습니다."를 출력하세요.
 #         비어 있지 않으면 for문으로 영수증을 출력하면서 합계를 계산하세요.
-
+total = 0
+if len(cart) == 0 : 
+    print("주문 내역이 없습니다.")
+else :
+    print("=== 영수증 ===")
+    
+    for a in cart :
+         print(f"{a['name']} x {a['count']} = {a['price']*a['count'] }" "원")
+         total = total + a['price'] * a['count']
+    print(f"합계: {total}원")    
 # TODO 8. 합계가 10,000원 이상이면 10% 할인한 뒤 결제 금액을 출력하세요.
